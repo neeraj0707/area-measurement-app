@@ -14,10 +14,6 @@
     "assetBundlePatterns": [
       "**/*"
     ],
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.areameasurement.app"
-    },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
@@ -25,8 +21,17 @@
       },
       "package": "com.areameasurement.app"
     },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.areameasurement.app"
+    },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ff3d191c-6bbc-41fa-be6b-828c9d8cb9b8"
+      }
     }
   }
 }
